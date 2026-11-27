@@ -1,3 +1,5 @@
+![Physical AI Engineer — 양팔 로봇이 물을 따라 테이블로 옮기는 픽셀 애니메이션](./assets/banner.gif)
+
 # 안녕하세요, 장준서입니다 🤖
 
 **Physical AI 엔지니어 — 양팔 로봇 매니퓰레이션 · 모방학습(Imitation Learning)**
