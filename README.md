@@ -37,9 +37,9 @@
 
 | 분야 | 프로젝트 | 결과 |
 |---|---|---|
-| 의료 AI (동국대 AIM Lab) | [커프리스 혈압 추정](https://github.com/jangjunseo05/bp-estimation/blob/main/README.md) · [PPG 부정맥 분류](https://github.com/jangjunseo05/ppg-abnormality-classification/blob/main/README.md) | MAE 4.87 / 4.25 mmHg · AUC 0.83 |
+| 의료 AI (동국대 AIM Lab) | [커프리스 혈압 추정](https://github.com/jangjunseo05/bp-estimation/blob/main/README.md) · [PPG 부정맥 분류](https://github.com/jangjunseo05/ppg-abnormality-classification/blob/main/README.md) | ECG · PPG 885명 · 3,308구간 선별 · 부정맥 AUC 0.83 |
 | 정신건강 AI (성균관대 LAMDA Lab) | [MindTrekking 코어 시스템](https://github.com/jangjunseo05/mindtrekking-core-system/blob/main/README.md) | MBCT 기반 청소년 디지털 치료 게임(Unity), IITP 과제 제안 선정 |
-| LLM | [GPT-2 멀티태스크 NLP](https://github.com/jangjunseo05/nlp-multitask/blob/main/README.md) | GPT-2 직접 구현, LoRA · 각운 손실 등 과제별 개선 |
+| LLM | [GPT-2 멀티태스크 NLP](https://github.com/jangjunseo05/nlp-multitask/blob/main/README.md) | GPT-2 코드 틀의 핵심 연산을 채워 완성, 오버샘플링 · LoRA 등 과제별 기법 적용 |
 
 ---
 
